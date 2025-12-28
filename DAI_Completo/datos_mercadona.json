@@ -1,0 +1,410 @@
+[
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/0daf43fb5761b823ce83c985930c97c9.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz redondo Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "1,30 € /ud.",
+    "precio_euros": 1.3
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/801f924df0d429d82c0a136901dcb9b0.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz largo Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "1,35 € /ud.",
+    "precio_euros": 1.35
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/3d5a3a0f0c7a9b8e1a6503dbe5be466d.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz redondo La Fallera",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "1,69 € /ud.",
+    "precio_euros": 1.69
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/485f5e653b6655185c51eec9858703cb.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz cocido basmati Sabroz",
+    "texto_2": "2 vasitos x 125 g",
+    "texto_precio": "1,15 € /pack",
+    "precio_euros": 1.15
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/3c538ead2ed048792639ef28915cfaef.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz cocido integral Sabroz",
+    "texto_2": "2 vasitos x 125 g",
+    "texto_precio": "1,10 € /pack",
+    "precio_euros": 1.1
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/696d7c325a27f1bcc0b2244e7e3ecb2c.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz bomba Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "5,10 € /ud.",
+    "precio_euros": 5.1
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/cccf4ae8ce7152534fba1cd7c2689433.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Quinoa cocida blanca y roja Sabroz",
+    "texto_2": "2 vasitos x 125 g",
+    "texto_precio": "1,40 € /pack",
+    "precio_euros": 1.4
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/b87d489084215ea73d35d6c2d465f39e.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz cocido redondo Sabroz",
+    "texto_2": "2 vasitos x 125 g",
+    "texto_precio": "1,10 € /pack",
+    "precio_euros": 1.1
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/44a0df1169e9ebdceb061ebea08b4d42.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz redondo J Sendra Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "1,60 € /ud.",
+    "precio_euros": 1.6
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/ff02e0b326c0d33682f76e66cc825dda.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz basmati aromático Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "2,20 € /ud.",
+    "precio_euros": 2.2
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/3dd7917697599599538d2d9aaaba2c2a.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Cous cous mediano Bia",
+    "texto_2": "Caja 1 kg",
+    "texto_precio": "1,93 € /ud.",
+    "precio_euros": 1.93
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/1c5a40f534247a5a8b8e16737c809be8.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz vaporizado Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "1,65 € /ud.",
+    "precio_euros": 1.65
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/592d283cf4632d143619314f392edc15.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Quinoa Hacendado",
+    "texto_2": "Paquete 500 g",
+    "texto_precio": "3,05 € /ud.",
+    "precio_euros": 3.05
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/91f06301eb93ba8f1c5c9034ad1aca9f.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz integral largo Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "1,65 € /ud.",
+    "precio_euros": 1.65
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/bc5fcc520250ffec2cada3273830046c.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz redondo Sabor",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "2,45 € /ud.",
+    "precio_euros": 2.45
+  },
+  {
+    "categoría": "Arroz",
+    "url_img": "https://prod-mercadona.imgix.net/images/e2d8b845aff0cf75e5999abe2df136b7.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Arroz largo Sabroz",
+    "texto_2": "2 vasitos x 125 g",
+    "texto_precio": "1,10 € /pack",
+    "precio_euros": 1.1
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/c1788076223b499bd260c6a03d89b087.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva 0,4º Hacendado",
+    "texto_2": "Garrafa 5 L",
+    "texto_precio": "17,25 € /ud.",
+    "precio_euros": 17.25
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/65c2349950feb1958362e06217003b10.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva 0,4º Hacendado",
+    "texto_2": "Botella 1 L",
+    "texto_precio": "3,55 € /ud.",
+    "precio_euros": 3.55
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/e9c286dc179e75d80ba0d9a0c6ca2717.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva virgen extra Hacendado",
+    "texto_2": "Garrafa 3 L",
+    "texto_precio": "13,70 € /ud.",
+    "precio_euros": 13.7
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/187d68e356f13378cd4e31bbc613da76.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva virgen extra Hacendado",
+    "texto_2": "Botella 1 L",
+    "texto_precio": "4,65 € /ud.",
+    "precio_euros": 4.65
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/c60e6e09dc2037a291515d3b15af376c.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva virgen extra Hacendado Gran Selección",
+    "texto_2": "Botella 750 ml",
+    "texto_precio": "5,95 € /ud.",
+    "precio_euros": 5.95
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/9d3accbd38120190f64f6f4b07781e13.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva 1º Hacendado",
+    "texto_2": "Garrafa 5 L",
+    "texto_precio": "18,45 € /ud.",
+    "precio_euros": 18.45
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/fe860edbcbb7504d90ad34af0b93b6d7.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva 1º Hacendado",
+    "texto_2": "Botella 1 L",
+    "texto_precio": "3,95 € /ud.",
+    "precio_euros": 3.95
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/01d37a541419ec68db44bc2bf072e317.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva virgen Hacendado",
+    "texto_2": "Garrafa 3 L",
+    "texto_precio": "11,75 € /ud.",
+    "precio_euros": 11.75
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/a6b5607809fdd257ffd5e778791bdc6a.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva virgen Hacendado",
+    "texto_2": "Botella 1 L",
+    "texto_precio": "4,10 € /ud.",
+    "precio_euros": 4.1
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/efb4b2c1a0e2cb8d9d522a815c295fa0.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva virgen extra Hacendado",
+    "texto_2": "Spray 200 ml",
+    "texto_precio": "2,80 € /ud.",
+    "precio_euros": 2.8
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/218712ed55645f7f5a0eb8f40d96aea0.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de oliva virgen extra Picual Casa Juncal",
+    "texto_2": "Botella 500 ml",
+    "texto_precio": "4,95 € /ud.",
+    "precio_euros": 4.95
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/44c1552cc9f3945d63d01565d313846c.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Vinagre de vino blanco Hacendado",
+    "texto_2": "Botella 1 L",
+    "texto_precio": "0,65 € /ud.",
+    "precio_euros": 0.65
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/6803f40bdcd3d9b3be574bcee41399f4.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Vinagre de manzana Hacendado",
+    "texto_2": "Botella 1 L",
+    "texto_precio": "0,90 € /ud.",
+    "precio_euros": 0.9
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/1910ee61299100e2bca29c2b39fab7a5.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Limón exprimido Hacendado",
+    "texto_2": "Botella 280 ml",
+    "texto_precio": "1,05 € /ud.",
+    "precio_euros": 1.05
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/f38299e92edeb2b5c78eeb642f7e3752.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Crema de vinagre balsámico de Módena Hacendado",
+    "texto_2": "Botella 250 g",
+    "texto_precio": "1,80 € /ud.",
+    "precio_euros": 1.8
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/bfa0c4aabf80adf4cd9a390df6aa7184.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Vinagre de Jerez reserva Hacendado",
+    "texto_2": "Botella 250 ml",
+    "texto_precio": "2,00 € /ud.",
+    "precio_euros": 2
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/bbee83a931fd33117064e444144d1902.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Bebida aromatizada a base de vino para cocinar Abuela Carola",
+    "texto_2": "Botella 750 ml",
+    "texto_precio": "2,35 € /ud.",
+    "precio_euros": 2.35
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/8ce7a93a2c6bf9fbffcb10f388eeb0a8.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Reducción bálsamica de vinagre Pedro Ximénez Hacendado",
+    "texto_2": "Botella 300 g",
+    "texto_precio": "2,25 € /ud.",
+    "precio_euros": 2.25
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/f65c196d0aae6388f9e6852c381f8da4.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Vinagre balsámico de Módena Hacendado",
+    "texto_2": "Botella 500 ml",
+    "texto_precio": "2,35 € /ud.",
+    "precio_euros": 2.35
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/e6398afba1d032d2e1c0489fd727d2f6.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de girasol refinado 0,2º Hacendado",
+    "texto_2": "Garrafa 5 L",
+    "texto_precio": "8,70 € /ud.",
+    "precio_euros": 8.7
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/fc8cd01eaf02732b8e28d5136850204d.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de girasol refinado 0,2º Hacendado",
+    "texto_2": "Botella 1 L",
+    "texto_precio": "1,80 € /ud.",
+    "precio_euros": 1.8
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/2fe6ba84f4e3783e1e57c42903035bd3.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Aceite de coco virgen Hacendado",
+    "texto_2": "Bote 450 ml",
+    "texto_precio": "5,45 € /ud.",
+    "precio_euros": 5.45
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/5097b3d7450edab7c2d9586299f5f3b9.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal fina Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "0,40 € /ud.",
+    "precio_euros": 0.4
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/14d233ae4aee44619f27e63caaed1f2e.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal fina de mesa Hacendado",
+    "texto_2": "Bote 300 g",
+    "texto_precio": "0,75 € /ud.",
+    "precio_euros": 0.75
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/409a53c0327dff2c4b91e6b4c58efa42.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal yodada fina Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "0,45 € /ud.",
+    "precio_euros": 0.45
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/8b9798cc6f23201e8191711f58368727.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal gruesa Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "0,40 € /ud.",
+    "precio_euros": 0.4
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/5ae57e0348cf657e21ffa47ad36ea448.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Bicarbonato de sódio Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "1,45 € /ud.",
+    "precio_euros": 1.45
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/0cdfaaf94335d5701e8f433bdf49c914.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Bicarbonato de sódio Hacendado",
+    "texto_2": "Bote 300 g",
+    "texto_precio": "1,10 € /ud.",
+    "precio_euros": 1.1
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/36bc3658a807997961ec5fda23dd948e.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Escamas de sal marina natural Polasal",
+    "texto_2": "Bote 125 g",
+    "texto_precio": "2,00 € /ud.",
+    "precio_euros": 2
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/c46d67d22d1cf40d537ab349322b8da2.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal gruesa para hornear Hacendado",
+    "texto_2": "Paquete 2 kg",
+    "texto_precio": "1,40 € /ud.",
+    "precio_euros": 1.4
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/bd81680a3655bf89428f333254f34979.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal de ajo Hacendado",
+    "texto_2": "Bote 130 g",
+    "texto_precio": "1,80 € /ud.",
+    "precio_euros": 1.8
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/e01b7ced535cf57318ff7c7a1628d3ed.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal de frutas sabor limón Hacendado",
+    "texto_2": "Bote 250 g",
+    "texto_precio": "2,10 € /ud.",
+    "precio_euros": 2.1
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/eeb93d74d5e3298a8f93b4b78dffdb7b.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal 60% menos de sodio Hacendado",
+    "texto_2": "Bote 250 g",
+    "texto_precio": "2,30 € /ud.",
+    "precio_euros": 2.3
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/6666d298f039f78188651aa1fd47dc03.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Preparado para ahumar Hacendado",
+    "texto_2": "Bote 750 g",
+    "texto_precio": "3,30 € /ud.",
+    "precio_euros": 3.3
+  },
+  {
+    "categoría": "\n          Aceite, vinagre y sal\n        ",
+    "url_img": "https://prod-mercadona.imgix.net/images/6dbe958696d20fec014fbbf536ea4593.jpg?fit=crop&h=300&w=300",
+    "texto_1": "Sal rosa del Himalaya Hacendado",
+    "texto_2": "Paquete 1 kg",
+    "texto_precio": "2,65 € /ud.",
+    "precio_euros": 2.65
+  }
+]

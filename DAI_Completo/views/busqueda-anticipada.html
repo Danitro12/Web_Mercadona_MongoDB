@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Búsqueda anticipada</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@unocss/reset/tailwind.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@unocss/runtime"></script>
+  <script src="/static/js/busqueda_anticipada.js" defer></script>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- Header tipo Mercadona -->
+  <header class="bg-white shadow p-4 flex items-center justify-between">
+    <!-- Logo -->
+    <div class="flex-shrink-0">
+      <img src="/static/logo_mercadona.png" alt="Logo Mercadona" width="150" height="35">
+    </div>
+
+    <!-- Barra de búsqueda centrada -->
+    <div class="flex-1 mx-4">
+      <input
+        id="busqueda-header"
+        type="text"
+        placeholder="Buscar productos..."
+        class="w-full rounded-full border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+      />
+    </div>
+
+    <!-- Menú y carrito -->
+    <div class="flex items-center space-x-4">
+      <a href="#" class="text-gray-700 hover:text-black">Categorías</a>
+      <a href="#" class="text-gray-700 hover:text-black">Listas</a>
+      <div class="flex items-center bg-yellow-400 text-black rounded-full px-3 py-1 font-semibold">
+        <span class="mr-2">🛒</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="flex flex-col items-center p-6">
+    <div id="resultados" class="mt-4 text-lg font-semibold text-gray-700 w-full max-w-md"></div>
+
+		<div id="tarjetas" class="flex flex-wrap gap-4 mt-4"></div>
+		<template id="plantilla">
+			<div class="max-w-sm rounded overflow-hidden w-60 hover:shadow border p-2">
+				<img class="w-full h-48 object-cover mb-2" src="" alt="producto">
+				<div class="px-2 py-2">
+					<div class="mb-2 text-sm nombre"></div>
+					<div class="mb-2 text-sm precio"></div>
+				</div>
+				<div class="px-2 pb-2 text-center">
+					<span class="w-full inline-block rounded-full px-3 py-1 text-sm text-yellow-800 
+											mr-2 mb-2 border border-yellow-600 hover:bg-yellow-200 add-cart">
+						Añadir al carro
+					</span>
+				</div>
+			</div>
+		</template>
+  </main>
+
+</body>
+</html>

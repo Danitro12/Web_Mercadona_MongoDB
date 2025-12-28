@@ -1,0 +1,34 @@
+### Obtener todos los productos
+GET http://localhost:8000/api/productos
+
+###
+
+### Obtener un producto por ID
+GET http://localhost:8000/api/productos/68f1f8f05c60161670bdf3f4
+
+###
+POST http://localhost:8000/api/productos/
+Content-Type: application/json
+
+{
+
+  "categoria": "Pescado",
+  "url_img": "https://prod-mercadona.imgix.net/images/0daf43fb5761b823ce83c985930c97c9.jpg?fit=crop&h=300&w=300",
+  "texto_1": "Pescado redondo Hacendado",
+  "texto_2": "Paquete 1 kg",
+  "texto_precio": "1.3 € /ud.",
+  "precio_euros": 1.3
+
+}
+
+### Actualizar precio
+PUT http://localhost:8000/api/productos/68f1f8f05c60161670bdf403
+Content-Type: application/json
+
+{
+  "precio_euros": 1.1
+}
+
+
+### Eliminar
+DELETE http://localhost:8000/api/productos/ID_AQUI

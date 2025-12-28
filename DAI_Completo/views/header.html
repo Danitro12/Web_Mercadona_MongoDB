@@ -1,0 +1,46 @@
+<header class="header">
+      <!--<h1 class="text m-0">Tienda DAI</h1>-->
+      
+      
+        <!-- Logo -->
+      <div>
+        <img
+          src="/static/logo_mercadona.png"
+          alt="Logo Mercadona"
+          width="230"
+          height="35"
+          class="me-3"
+        />
+        
+      </div>
+      <form class="boton d-flex" role="search" method="GET" action="/busqueda">
+        <input
+          id="busqueda-header"
+          class="form-control me-2"
+          type="search"
+          name="busqueda"
+          placeholder="Buscar productos..."
+          aria-label="Search"
+          
+        />
+        <button class="boton btn btn-light" type="submit">Buscar</button>
+      </form>
+      <div>
+        {% if usuario %}
+          <span class="me-3">👤 {{ usuario }}</span>
+          <a href="/usuarios/logout" class="btn btn-outline-danger">Salir</a>
+        {% else %}
+          <a href="/usuarios/login" class="btn btn-outline-primary">Identificarse</a>
+        {% endif %}
+      </div>
+      <button class="carrito boton btn btn-light" type="submit">
+          <img src="/static/carrito.png" alt="Logo carrito" width="35" height="35" class="carrito"/>
+          <span>
+            {{ cantidadCarrito }}
+          </span>
+          <span>
+            {{ precioCarrito }} $
+          </span>
+      </button>
+        
+    </header>

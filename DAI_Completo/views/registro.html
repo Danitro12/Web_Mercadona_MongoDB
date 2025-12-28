@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Registro{% endblock %}
+{% block content %}
+
+<body>
+    <!-- Minimal Login Form -->
+    <div class="form-container">
+        <form class="minimal-form" method="POST" action="/usuarios/registro">
+            <h2 class="form-title">Registrate!</h2>
+            {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+            {% endif %}
+            <div class="mb-4">
+                <input type="text" name="usuario" class="form-control" placeholder="Usuario">
+            </div>
+            <div class="mb-4">
+                <input type="password" name="password" class="form-control" placeholder="Contraseña">
+            </div>
+            <button type="submit" class="btn btn-primary mb-3">Registrate</button>
+
+            <div class="text-center">
+                <a href="/usuarios/login" class="text-decoration-none form-text">¿Ya tiene cuenta? Inicia sesion</a>
+            </div>
+        </form>
+    </div>
+
+{% endblock %}

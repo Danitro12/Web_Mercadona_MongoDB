@@ -1,0 +1,57 @@
+.header{
+  position: fixed;
+  top: 0;
+  left: 0;    
+  height: 76px;
+  display: flex !important;
+  padding: 0 24px;
+  background: white;
+  width: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  z-index: 1000;
+  gap: 20px;
+}
+
+.body{
+  margin: 0;
+}
+
+.header input[type="search"]{
+  width: 400px;
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+.boton{
+  border-radius: 20px;
+}
+
+.boton-add-cart{
+  margin-top: auto;
+  display: block;
+  width: 100%;
+  border-radius: 20px;
+}
+
+.container_precio{
+  justify-content: flex-start;
+  margin: 0;
+  display: flex;
+  gap: 5px;
+}
+
+.precio{
+  display: flex;
+  text-align: left;
+  font-weight: 700;
+  color:black;
+}
+
+.precio_extra{
+  color: lightgrey;
+}
+
+.carrito{
+  margin-left: auto;
+}

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+{% block content %}
+<body>
+  <div class="form-container">
+    <form class="minimal-form" method="POST" action="/usuarios/login">
+        <h2 class="form-title">Inicia sesión!</h2>
+
+        {% if error %}
+        <div class="alert alert-danger">{{ error }}</div>
+        {% endif %}
+
+        <div class="mb-4">
+            <input 
+                type="text" 
+                name="usuario" 
+                class="form-control" 
+                placeholder="Usuario" 
+                required>
+        </div>
+
+        <div class="mb-4">
+            <input 
+                type="password" 
+                name="password" 
+                class="form-control" 
+                placeholder="Contraseña" 
+                required>
+        </div>
+
+        <button type="submit" class="btn btn-primary mb-3 w-100">
+            Iniciar sesión
+        </button>
+
+        <div class="text-center">
+            <a href="/usuarios/registro" class="text-decoration-none form-text">Regístrate</a>
+        </div>
+    </form>
+</div>
+</body>
+
+
+{% endblock %}

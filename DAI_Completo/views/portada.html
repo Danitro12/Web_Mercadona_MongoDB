@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Portada{% endblock %}
+
+{% block header %}
+  {% include "header.html" %}
+{% endblock %}
+{% block content %}
+<h2>Productos destacados</h2>
+<div class="container p-4 rounded">
+  <div class="row">
+    {% for p in productos %}
+    <div class="col-12 col-sm-6 col-md-3 mb-3 d-flex justify-content-center">
+      <div class="boton btn btn-outline-light p-3">
+        <img src="{{ p.url_img }}" alt="{{ p.nombre }}" class="img-fluid rounded" />
+        <h4 data-testid="product-cell-name" class="text-sm-center" style="color:black;">{{ p.texto_1 }}</h4>
+        <div class="container_precio"> 
+          <p class="precio">{{ p.precio_euros }} €</p>
+          <p class="precio_extra"> /ud.</p>
+        </div>
+        <form action="/al_carrito/{{ p._id }}" method="POST">
+          <input type="hidden" name="id" value="{{ p._id }}">
+          <button class="boton-add-cart btn btn-outline-warning">Añadir al carro</button>
+        </form>
+        {% if esAdmin %}
+            <div class="container_precio_admin mt-2">
+              <input 
+                class="precio-input form-control mb-2" 
+                value="{{ p.precio_euros }}" 
+                data-id="{{ p._id }}"
+              >
+              <button 
+                class="btn btn-outline-danger btn-cambiar-precio"
+                data-id="{{ p._id }}"
+              >
+                Cambiar precio
+              </button>
+            </div>
+        {% else %}
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
